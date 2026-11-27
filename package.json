@@ -1,0 +1,34 @@
+{
+  "name": "qrius-capstone-jabin-manandhar",
+  "version": "1.0.0",
+  "description": "Qrius Capstone - Playwright test suite for Dai Hire Me",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:ui": "npx playwright test --ui",
+    "test:headed": "npx playwright test --headed",
+    "test:debug": "npx playwright test --debug",
+    "test:report": "npx playwright show-report",
+    "test:ui-only": "npx playwright test tests/ui",
+    "test:api-only": "npx playwright test tests/api",
+    "test:db-only": "npx playwright test tests/db",
+    "test:security-only": "npx playwright test tests/security",
+    "test:a11y-only": "npx playwright test tests/accessibility"
+  },
+  "keywords": [
+    "qrius",
+    "capstone",
+    "playwright",
+    "qa",
+    "automation"
+  ],
+  "author": "Jabin Manandhar",
+  "license": "MIT",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.65.1",
+    "@types/node": "^26.6.11",
+    "dotenv": "^18.0.10",
+    "pg": "^8.11.3"
+  }
+}
