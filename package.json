@@ -13,7 +13,11 @@
     "test:api-only": "npx playwright test tests/api",
     "test:db-only": "npx playwright test tests/db",
     "test:security-only": "npx playwright test tests/security",
-    "test:a11y-only": "npx playwright test tests/accessibility"
+    "test:a11y-only": "npx playwright test tests/accessibility",
+
+    "test:api": "playwright test --project=api --grep-invert @serial",
+    "test:api:serial": "playwright test --project=api --grep @serial --workers=1",
+    "report": "playwright show-report"
   },
   "keywords": [
     "qrius",
