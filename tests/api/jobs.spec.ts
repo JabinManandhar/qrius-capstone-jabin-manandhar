@@ -90,8 +90,7 @@ test('TC_API_08 [BUG-001] pagination is consistent and invalid paging does not c
 });
 
 test.describe('SC_API_06 Verify a visitor can view a single job, and unknown jobs are handled safely', () => {
-  test('TC_API_09 view one job, unknown id and non-numeric id', async () => {
-    const id = await createJob(employer);
+test('TC_API_09 [BUG-002] view one job, unknown id and non-numeric id', async () => {    const id = await createJob(employer);
     try {
       const ok = await visitor.get(`jobs/${id}`);
       expect(ok.status(), 'existing job').toBe(200);
