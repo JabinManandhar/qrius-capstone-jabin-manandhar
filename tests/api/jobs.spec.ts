@@ -71,8 +71,7 @@ test.describe('SC_API_05 Verify a visitor can browse jobs using filters, sorting
   // test creates or deletes a job while it runs. Therefore, we need to exclude it from the normal parallel run
   // (npm run test:api) and must be run on its own AFTER that run finishes:
   //  We can use the command-> npm run test:api:serial
-  test('TC_API_08 pagination is consistent and invalid paging does not crash', { tag: '@serial' }, async () => {
-    const seen: number[] = [];
+test('TC_API_08 [BUG-001] pagination is consistent and invalid paging does not crash', { tag: '@serial' }, async () => {    const seen: number[] = [];
     let total = -1;
     for (let page = 1; page <= 30; page++) {
       const body = await getList(`?limit=5&page=${page}`);
