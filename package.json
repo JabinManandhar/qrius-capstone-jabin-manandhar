@@ -14,10 +14,11 @@
     "test:db-only": "npx playwright test tests/db",
     "test:security-only": "npx playwright test tests/security",
     "test:a11y-only": "npx playwright test tests/accessibility",
-
     "test:api": "playwright test --project=api --grep-invert @serial",
     "test:api:serial": "playwright test --project=api --grep @serial --workers=1",
-    "report": "playwright show-report"
+    "report": "playwright show-report",
+
+    "test:db": "playwright test --project=db"
   },
   "keywords": [
     "qrius",
@@ -32,6 +33,7 @@
   "devDependencies": {
     "@playwright/test": "^1.65.1",
     "@types/node": "^26.6.11",
+    "@types/pg": "^8.23.1",
     "dotenv": "^18.0.10",
     "pg": "^8.11.3"
   }
