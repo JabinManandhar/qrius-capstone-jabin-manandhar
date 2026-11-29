@@ -23,8 +23,7 @@ export default defineConfig({
     { name: 'chromium', use: { ...devices['Desktop Chrome'] } },
     { name: 'firefox', use: { ...devices['Desktop Firefox'] } },
     { name: 'webkit', use: { ...devices['Desktop Safari'] } },
-
-        { name: 'api', testMatch: /tests\/api\/.*\.spec\.ts/ },
-
+    { name: 'api', testMatch: /tests\/api\/.*\.spec\.ts/ },
+    { name: 'db', testMatch: /tests\/db\/.*\.spec\.ts/ },
   ],
 });
