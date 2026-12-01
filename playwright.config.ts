@@ -27,9 +27,19 @@ export default defineConfig({
     { name: "db", testMatch: /tests\/db\/.*\.spec\.ts/ },
     { name: "security", testMatch: /tests\/security\/.*\.spec\.ts/ },
     {
-      name: "ui",
+      name: "ui-chromium",
       testDir: "./tests/ui",
       use: { ...devices["Desktop Chrome"] },
+    },
+    {
+      name: "ui-firefox",
+      testDir: "./tests/ui",
+      use: { ...devices["Desktop Firefox"] },
+    },
+    {
+      name: "ui-webkit",
+      testDir: "./tests/ui",
+      use: { ...devices["Desktop Safari"] },
     },
   ],
 });
