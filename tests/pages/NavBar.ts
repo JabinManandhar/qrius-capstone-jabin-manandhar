@@ -38,7 +38,7 @@ export class NavBar {
     await this.logoutButton.click();
   }
 
-  /** The badge reads "{full_name} ({role})". */
+  /** The badge reads "{full_name}:({role})". */
   async expectLoggedIn(fullName: string, role: string): Promise<void> {
     await expect(this.userBadge).toHaveText(`${fullName} (${role})`);
     await expect(this.dashboardLink).toBeVisible();
