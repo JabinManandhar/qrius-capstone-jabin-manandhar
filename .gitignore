@@ -1,7 +1,7 @@
 
 # Playwright
 node_modules/
-/test-results/
+/test-results/*
 /playwright-report/
 /blob-report/
 /playwright/.cache/
@@ -12,3 +12,6 @@ node_modules/
 
 # Except the example template
 !.env.example
+
+# Except the HTML report template
+!test-results/html-report/
