@@ -1,5 +1,6 @@
 import { Pool } from 'pg';
 
+
 export type UserRow = {
   id: number;
   full_name: string;
@@ -30,7 +31,7 @@ function getPool(): Pool {
   return pool;
 }
 
-/** Call once per worker when finished (the worker fixture in fixtures/index.ts does this). */
+/** Call once per worker when finished (the worker fixture in fixtures/index.ts does it). */
 export async function closePool(): Promise<void> {
   if (pool) {
     await pool.end();
