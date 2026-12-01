@@ -11,7 +11,11 @@ export default defineConfig({
   forbidOnly: !!process.env.CI,
   retries: process.env.CI ? 2 : 0,
   workers: process.env.CI ? 1 : undefined,
-  reporter: [["html"], ["list"]],
+  reporter: [
+    ["list"],
+    ["html", { outputFolder: "test-results/html-report", open: "never" }],
+  ],
+  outputDir: "test-results/artifacts",
   use: {
     baseURL: BASE_URL,
     trace: "on-first-retry",
